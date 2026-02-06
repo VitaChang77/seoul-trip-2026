@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首爾7天6夜親子孝親行 (2/11-2/17)</title>
+    <style>
+        :root {
+            --primary: #3498db;
+            --accent: #e74c3c;
+            --bg: #f4f6f7;
+            --card-bg: #ffffff;
+            --text: #2c3e50;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1, h2, h3 { margin-top: 0; }
+        .container { max-width: 600px; margin: 0 auto; }
+        
+        /* Info Cards */
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .header { text-align: center; margin-bottom: 30px; }
+        .flight-info { font-size: 0.9em; background: #eef7fa; padding: 10px; border-radius: 8px; margin-bottom: 10px; }
+        
+        /* Tags */
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+        .tag-transport { background: #e1f5fe; color: #0288d1; }
+        .tag-food { background: #fff3e0; color: #f57c00; }
+        .tag-alert { background: #ffebee; color: #c62828; }
+        .tag-shop { background: #f3e5f5; color: #7b1fa2; }
+
+        /* Korean Address Box */
+        .korean-box {
+            background: #f8f9fa;
+            border-left: 4px solid var(--primary);
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 0.9em;
+        }
+        .korean-text {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #000;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .copy-hint { font-size: 0.75em; color: #7f8c8d; }
+
+        /* Accordion for Days */
+        details {
+            background: var(--card-bg);
+            margin-bottom: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        summary {
+            padding: 15px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            background: #fff;
+            position: relative;
+            list-style: none; /* Hide default triangle */
+        }
+        summary::-webkit-details-marker { display: none; }
+        summary::after {
+            content: '+'; 
+            position: absolute; 
+            right: 20px; 
+            font-size: 1.2em;
+            color: var(--primary);
+        }
+        details[open] summary::after { content: '-'; }
+        details[open] summary { border-bottom: 1px solid #eee; background: #fdfdfd; }
+        .day-content { padding: 20px; }
+        
+        /* Checklist */
+        .checklist label { display: block; margin-bottom: 8px; cursor: pointer; }
+        .checklist input { margin-right: 10px; }
+
+        /* Weather Icon Placeholder */
+        .weather-summary { display: flex; justify-content: space-between; align-items: center; background: linear-gradient(135deg, #6dd5fa, #2980b9); color: white; padding: 15px; border-radius: 12px; margin-bottom: 20px; }
+        
+        .footer { text-align: center; font-size: 0.8em; color: #95a5a6; margin-top: 40px; }
+
+        /* Highlighting Holiday */
+        .holiday-warning {
+            border: 2px solid var(--accent);
+            background-color: #fff5f5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🇰🇷 首爾親子孝親慢活行</h1>
+        <p>2026/02/11 (三) - 02/17 (二)</p>
+    </div>
+
+    <div class="weather-summary">
+        <div>
+            <strong>天氣預報 (2月)</strong><br>
+            預計氣溫: -5°C ~ 5°C<br>
+            <small>⚠️ 注意路面結冰，請穿防滑鞋</small>
+        </div>
+        <div style="font-size: 2em;">❄️</div>
+    </div>
+
+    <div class="card">
+        <h3>✈️ 航班 & 住宿</h3>
+        <div class="flight-info">
+            <strong>去程:</strong> KE2022 | 12:25 TPE ➝ 15:50 ICN<br>
+            <strong>回程:</strong> KE2027 | 16:20 ICN ➝ 18:10 TPE
+        </div>
+        <div class="korean-box">
+            <span class="copy-hint">給司機看 (Hotel):</span>
+            <span class="korean-text">데이즈 호텔 명동 (Days Hotel Myeongdong)</span>
+            地址: 서울특별시 중구 퇴계로 107 (충무로1가 24-30)<br>
+            <small>地鐵明洞站 5號出口旁</small>
+        </div>
+        <div style="margin-top:10px; font-size:0.9em; color:#e74c3c;">
+            <strong>⚠️ 重要提醒：</strong>
+            <ul>
+                <li>2/16-18 為韓國春節連假。</li>
+                <li>2/17 (回程日) 為農曆初一，大部分店家公休。</li>
+                <li>機場接送已預約，請留意接機牌。</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>📅 每日行程</h2>
+
+    <details open>
+        <summary>Day 1: 2/11 (三) 抵達與明洞美食</summary>
+        <div class="day-content">
+            <span class="tag tag-transport">機場接送</span> <span class="tag tag-food">明洞</span>
+            <p><strong>下午:</strong> 抵達仁川機場，搭乘預約好的專車直達飯店。</p>
+            <p><strong>晚上:</strong> 飯店 Check-in 後，步行至明洞商圈晚餐。</p>
+            <ul>
+                <li>推薦晚餐：明洞餃子 (刀削麵/蒸餃) 或 神仙雪濃湯。</li>
+                <li>活動：簡單逛逛明洞，買草莓吃，早點休息。</li>
+            </ul>
+            <div class="korean-box">
+                <span class="copy-hint">給司機看 (晚餐推薦):</span>
+                <span class="korean-text">명동교자 본점 (明洞餃子)</span>
+            </div>
+        </div>
+    </details>
+
+    <details>
+        <summary>Day 2: 2/12 (四) 雪地奔跑 & 樂天世界塔</summary>
+        <div class="day-content">
+            <span class="tag tag-transport">地鐵/計程車</span> <span class="tag tag-food">樂天百貨</span>
+            <p><strong>上午: 纛島漢江公園雪橇場</strong><br>
+            小朋友玩雪盆，大人看漢江風景。建議從明洞搭計程車前往(約25分)，省去轉車。</p>
+            <div class="korean-box">
+                <span class="korean-text">뚝섬한강공원 눈썰매장 (纛島雪橇場)</span>
+                位置：7號線紫陽站 2號出口
+            </div>
+            <hr>
+            <p><strong>下午: 樂天世界塔 & 水族館</strong><br>
+            室內溫暖行程。參觀水族館，傍晚去 Seoul Sky 觀景台。</p>
+            <div class="korean-box">
+                <span class="korean-text">롯데월드타워 & 아쿠아리움 (樂天世界塔/水族館)</span>
+            </div>
+        </div>
+    </details>
+
+    <details>
+        <summary>Day 3: 2/13 (五) 韓服古宮 & 廣藏市場</summary>
+        <div class="day-content">
+            <span class="tag tag-food">廣藏市場</span> <span class="tag tag-transport">計程車推薦</span>
+            <p><strong>上午: 廣藏市場</strong><br>
+            趁平日人潮較少時前往。必吃：綠豆煎餅、麻藥飯捲。</p>
+            <div class="korean-box">
+                <span class="korean-text">광장시장 (廣藏市場)</span>
+                鐘路5街站 8號出口
+            </div>
+            <hr>
+            <p><strong>下午: 韓服體驗 & 景福宮</strong><br>
+            換上韓服進宮拍照。長輩提醒：只逛「光化門」到「勤政殿」前段平地區域即可。</p>
+            <p><strong>順遊: 北村韓屋 (白麟濟家屋)</strong><br>
+            避開北村八景爬坡，改去平坦且免費的白麟濟家屋參觀。</p>
+            <div class="korean-box">
+                <span class="korean-text">경복궁 (景福宮)</span>
+            </div>
+        </div>
+    </details>
+
+    <details>
+        <summary>Day 4: 2/14 (六) 弘大望遠 & 汗蒸幕</summary>
+        <div class="day-content">
+            <span class="tag tag-shop">望遠/弘大</span> <span class="tag tag-transport">地鐵/計程車</span>
+            <p><strong>上午: 望遠市場</strong><br>
+            在地人的市場。必吃：炸雞、可樂餅。</p>
+            <div class="korean-box">
+                <span class="korean-text">망원시장 (望遠市場)</span>
+            </div>
+            <hr>
+            <p><strong>下午: 延南洞林道 (弘大旁)</strong><br>
+            適合散步的公園綠道，有很多文青咖啡廳。</p>
+            <hr>
+            <p><strong>晚上: SPAREX 汗蒸幕 (東大門店)</strong><br>
+            韓屋風格，適合家庭。位於 Good Morning City 商場 B3。搭計程車回飯店很近。</p>
+            <div class="korean-box">
+                <span class="korean-text">스파렉스 동대문점 (Sparex 東大門)</span>
+                Good Morning City B3
+            </div>
+        </div>
+    </details>
+
+    <details>
+        <summary>Day 5: 2/15 (日) 南山塔 & 最後採買</summary>
+        <div class="day-content">
+            <span class="tag tag-alert">除夕前採買</span> <span class="tag tag-shop">樂天超市</span>
+            <p><strong>上午: 南山首爾塔 (N Seoul Tower)</strong><br>
+            搭乘南山纜車上山，不用爬坡。</p>
+            <div class="korean-box">
+                <span class="korean-text">남산케이블카 (南山纜車搭乘處)</span>
+            </div>
+            <hr>
+            <p><strong>下午: 樂天超市 (首爾站)</strong><br>
+            <span style="color:red; font-weight:bold;">⚠️ 重要：今天要買完伴手禮！</span><br>
+            從明洞搭計程車去首爾站 Lotte Mart，買完直接搭車回飯店。</p>
+            <div class="korean-box">
+                <span class="korean-text">롯데마트 서울역점 (樂天超市 首爾站)</span>
+            </div>
+        </div>
+    </details>
+
+    <details class="holiday-warning">
+        <summary>Day 6: 2/16 (一) 慢活首爾 (小年夜)</summary>
+        <div class="day-content">
+            <span class="tag tag-alert">國定假日</span> <span class="tag tag-transport">步行/地鐵</span>
+            <p><strong>行程重點:</strong> 許多店家休息，建議走訪全年無休景點。</p>
+            <ul>
+                <li><strong>方案 A:</strong> COEX 星空圖書館 + 水族館 (室內避寒)。</li>
+                <li><strong>方案 B:</strong> 明洞聖堂 (就在飯店旁) + 清溪川散步。</li>
+            </ul>
+            <p><strong>晚餐:</strong> 明洞商圈內覓食 (觀光區營業率較高)。</p>
+            <div class="korean-box">
+                <span class="korean-text">별마당 도서관 (COEX 星空圖書館)</span>
+            </div>
+        </div>
+    </details>
+
+    <details class="holiday-warning">
+        <summary>Day 7: 2/17 (二) 春節返家</summary>
+        <div class="day-content">
+            <span class="tag tag-alert">春節當日</span> <span class="tag tag-transport">機場接送</span>
+            <p><strong>早上:</strong> 睡到自然醒，享用飯店早餐。</p>
+            <p><strong>12:00:</strong> 退房，搭乘預約好的專車前往仁川機場。</p>
+            <p><strong>16:20:</strong> KE2027 飛往台北。</p>
+            <p style="color:red; font-size:0.9em;">*今天是大年初一，路上可能會塞車，接送司機若提早到請配合出發。</p>
+        </div>
+    </details>
+
+    <div class="card">
+        <h3>🛍️ 必買必吃清單</h3>
+        <div class="checklist">
+            <h4>必吃</h4>
+            <label><input type="checkbox"> 橋村/BHC 炸雞</label>
+            <label><input type="checkbox"> 廣藏市場 綠豆煎餅</label>
+            <label><input type="checkbox"> 明洞餃子 / 雪濃湯</label>
+            <label><input type="checkbox"> 糖餅 (路邊攤)</label>
+            <label><input type="checkbox"> 香蕉牛奶 (胖胖瓶)</label>
+            
+            <h4>必買 (樂天超市)</h4>
+            <label><input type="checkbox"> 海苔 (橄欖油/芝麻油)</label>
+            <label><input type="checkbox"> HBAF 杏仁果 (多種口味)</label>
+            <label><input type="checkbox"> 零食 (Market O, 鯛魚燒蛋糕)</label>
+            <label><input type="checkbox"> 韓國芝麻油</label>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>🚖 交通小撇步</h3>
+        <ul>
+            <li><strong>地圖 App:</strong> 請下載 <a href="https://map.naver.com" target="_blank">Naver Map</a> 或 KakaoMap (Google Maps 不準)。</li>
+            <li><strong>計程車:</strong> 3大1小短程移動請直接叫 <strong>Uber</strong> (在韓國通用) 或 Kakao T。</li>
+            <li><strong>地鐵:</strong> 進出站請留意「電梯 (Elevator)」標示，韓文是 엘리베이터。</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        祝旅途愉快！Designed by Gemini<br>
+        Create for your Family Trip 2026
+    </div>
+</div>
+
+</body>
+</html>
